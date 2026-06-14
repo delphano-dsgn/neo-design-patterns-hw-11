@@ -1,0 +1,44 @@
+[
+  {
+    "type": "access_log",
+    "timestamp": "2025-05-01T12:00:00Z",
+    "userId": "user-123",
+    "ip": "192.168.0.1"
+  },
+  {
+    "type": "transaction",
+    "amount": "1400.50",
+    "currency": "usd",
+    "timestamp": "2025-05-01T12:10:00Z"
+  },
+  {
+    "type": "system_error",
+    "timestamp": "2025-05-01T12:15:00Z",
+    "level": "warning",
+    "message": "   Disk usage exceeded 90%   "
+  },
+  {
+    "type": "access_log",
+    "timestamp": "invalid-date",
+    "userId": "user-999",
+    "ip": "10.0.0.1"
+  },
+  {
+    "type": "transaction",
+    "amount": "abc",
+    "currency": "eur",
+    "timestamp": "2025-05-01T12:20:00Z"
+  },
+  {
+    "type": "system_error",
+    "timestamp": "2025-05-01T12:25:00Z",
+    "level": "critical",
+    "message": "Database connection drop"
+  },
+  {
+    "type": "access_log",
+    "timestamp": "2025-05-01T12:30:00Z",
+    "userId": "",
+    "ip": "256.0.0.1"
+  }
+]

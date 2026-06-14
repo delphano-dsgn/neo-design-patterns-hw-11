@@ -1,0 +1,14 @@
+{
+  "name": "neo-design-patterns-hw-11",
+  "version": "1.0.0",
+  "description": "Log processing pipeline using Chain of Responsibility and Mediator patterns",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "npx ts-node src/main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
